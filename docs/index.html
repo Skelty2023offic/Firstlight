@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Firstlight</title>
+<meta name="claude:search" content="Firstlight is a personal daily news briefing page. It lists today’s stories grouped by the reader’s interests, plus a short section of big stories from outside them. Clean single-column reader with light and dark themes.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="icon.svg">
+<style>
+:root{color-scheme:light dark;--bg:#E9EDF1;--card:#fff;--ink:#16212C;--mute:#566474;--line:#C9D1DA;--acc:#0E6F7E;--sun:#E8A920;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root{--bg:#0F161D;--card:#18222D;--ink:#E6ECF2;--mute:#92A0AE;--line:#27323D;--acc:#5CC4D3;--sun:#F2C14E}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:680px;margin:0 auto;padding:28px 20px 72px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--acc)}
+.brand img{width:28px;height:28px}
+h1{font-size:clamp(2rem,8vw,2.9rem);line-height:1.05;letter-spacing:-.03em;font-weight:800;margin:28px 0 6px}
+.sub{color:var(--mute);font-size:.9rem;margin:0}
+.horizon{display:flex;align-items:flex-end;margin:22px 0 8px}
+.horizon svg{display:block;margin-left:4px}
+.horizon i{flex:1;border-bottom:2px solid var(--ink);opacity:.85}
+h2{font-size:1.2rem;margin:0;font-weight:800;letter-spacing:-.01em}
+.hd{display:flex;align-items:baseline;justify-content:space-between;margin:44px 0 0;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.count{color:var(--mute);font-size:.82rem}
+.note{color:var(--mute);font-size:.88rem;margin:8px 0 0}
+article{position:relative;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px 16px;margin-top:12px}
+article:hover{border-color:var(--acc)}
+article:focus-within{outline:2px solid var(--acc);outline-offset:2px}
+.key article{border-left:4px solid var(--acc)}
+.meta{display:flex;gap:10px;font-size:.8rem;color:var(--mute);margin-bottom:4px}
+.src{color:var(--acc);font-weight:650}
+a{display:block;color:var(--ink);text-decoration:none;font-weight:700;font-size:1.06rem;line-height:1.3}
+a::after{content:"";position:absolute;inset:0}
+article:hover a{text-decoration:underline;text-decoration-color:var(--acc);text-underline-offset:3px}
+a:focus-visible{outline:none}
+.sum{color:var(--mute);font-size:.93rem;margin:8px 0 0}
+.msg{color:var(--mute);margin-top:40px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+.chip{font:inherit;font-size:.86rem;padding:6px 13px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.chip:hover{border-color:var(--acc)}
+.chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+.chip:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+  <div class="brand"><img src="icon.svg" alt="">Firstlight</div>
+  <h1 id="date"></h1>
+  <p class="sub" id="stamp">Loading today’s stories…</p>
+  <div class="horizon"><svg width="44" height="22" viewBox="0 0 44 22" aria-hidden="true"><path d="M2 22a20 20 0 0 1 40 0z" fill="var(--sun)"/></svg><i></i></div>
+  <div class="chips" id="chips" role="group" aria-label="Filter by interest"></div>
+  <div id="feed"></div>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x) e.textContent = x; return e; };
+const ago = iso => { const h = Math.round((Date.now() - new Date(iso)) / 36e5); return h < 1 ? "just now" : h < 24 ? h + "h ago" : "yesterday"; };
+function card(it) {
+  const a = el("article"), l = el("a", "", it.title);
+  l.href = it.link; l.target = "_blank"; l.rel = "noopener";
+  const m = el("div", "meta"); m.append(el("span", "src", it.source), el("span", "", ago(it.published)));
+  a.append(m, l);
+  if (it.summary) a.append(el("p", "sum", it.summary));
+  return a;
+}
+function block(title, note, items, key) {
+  const s = el("section"); s.dataset.name = title;
+  const hd = el("div", "hd"); hd.append(el("h2", "", title), el("span", "count", items.length + (items.length === 1 ? " story" : " stories"))); s.append(hd);
+  if (note) s.append(el("p", "note", note));
+  const box = el("div", key ? "key" : ""); items.forEach(i => box.append(card(i))); s.append(box);
+  return s;
+}
+function render(d) {
+  const g = new Date(d.generated);
+  $("date").textContent = g.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" });
+  $("stamp").textContent = "Updated " + g.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+  const f = $("feed");
+  if (d.important.length) f.append(block("Worth knowing", "Big stories outside your interests", d.important, true));
+  d.sections.forEach(s => f.append(block(s.title, "", s.items)));
+  if (!d.important.length && !d.sections.length) f.append(el("p", "msg", "No stories matched today. Add keywords or feeds in config.json."));
+  chips([...(d.important.length ? ["Worth knowing"] : []), ...d.sections.map(s => s.title)]);
+}
+let on = new Set();
+try { on = new Set(JSON.parse(localStorage.getItem("fl-filter") || "[]")); } catch (e) {}
+function apply() {
+  document.querySelectorAll("#feed section").forEach(s => s.hidden = on.size > 0 && !on.has(s.dataset.name));
+  document.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", c.dataset.name ? on.has(c.dataset.name) : on.size === 0));
+  try { localStorage.setItem("fl-filter", JSON.stringify([...on])); } catch (e) {}
+}
+function chips(names) {
+  on = new Set([...on].filter(n => names.includes(n)));
+  const box = $("chips");
+  [["", "All"], ...names.map(n => [n, n])].forEach(([n, label]) => {
+    const b = el("button", "chip", label); b.type = "button";
+    if (n) b.dataset.name = n;
+    b.onclick = () => { n ? (on.has(n) ? on.delete(n) : on.add(n)) : on.clear(); apply(); };
+    box.append(b);
+  });
+  apply();
+}
+(window.__NEWS__ ? Promise.resolve(window.__NEWS__) : fetch("news.json").then(r => r.json()))
+  .then(render)
+  .catch(() => { $("stamp").textContent = "Couldn’t load today’s stories. Run the Daily news workflow, then refresh."; });
+</script>
+</body>
+</html>
