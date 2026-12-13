@@ -1,0 +1,25 @@
+{
+  "interests": {
+    "Technology": ["ai", "artificial intelligence", "software", "chip", "cyber", "robot", "startup", "apple", "google", "microsoft", "open source"],
+    "Science and space": ["nasa", "space", "telescope", "physics", "climate", "species", "research", "astronomy", "quantum", "mars"],
+    "Business": ["economy", "inflation", "stocks", "market", "bank", "trade", "tariff", "interest rate", "energy"],
+    "Health": ["health", "vaccine", "cancer", "study finds", "medical", "drug", "hospital", "diet", "sleep"]
+  },
+  "interest_feeds": [
+    "https://feeds.bbci.co.uk/news/technology/rss.xml",
+    "https://feeds.arstechnica.com/arstechnica/index",
+    "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+    "https://feeds.bbci.co.uk/news/business/rss.xml",
+    "https://feeds.bbci.co.uk/news/health/rss.xml"
+  ],
+  "world_feeds": [
+    "https://feeds.bbci.co.uk/news/world/rss.xml",
+    "https://feeds.npr.org/1001/rss.xml",
+    "https://www.theguardian.com/world/rss",
+    "https://www.aljazeera.com/xml/rss/all.xml"
+  ],
+  "urgent_words": ["war", "attack", "earthquake", "election", "dies", "killed", "ceasefire", "summit", "crisis", "outbreak", "storm", "collapse", "resigns", "sanctions"],
+  "per_interest": 4,
+  "important_count": 5,
+  "max_age_hours": 36
+}
