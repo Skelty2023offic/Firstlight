@@ -1,40 +1,40 @@
 {
- "generated": "2026-12-13T21:30:53.301714+00:00",
+ "generated": "2026-12-14T21:58:30.266402+00:00",
  "important": [
   {
-   "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-   "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+   "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+   "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
-   "published": "2026-12-12T12:44:39+00:00"
+   "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+   "published": "2026-12-14T15:03:43+00:00"
   },
   {
-   "title": "Six Colombian soldiers killed in attack near Venezuelan border",
-   "link": "https://www.aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border?traffic_source=rss",
-   "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-   "summary": "President Abelardo de la Espriella has pledged to pursue those responsible as violence by armed groups escalates.",
-   "published": "2026-12-13T16:00:03+00:00"
-  },
-  {
-   "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-   "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+   "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+   "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
-   "published": "2026-12-12T14:21:38+00:00"
+   "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+   "published": "2026-12-14T16:03:02+00:00"
   },
   {
-   "title": "US judge blocks Trump’s plans to redevelop East Potomac golf course",
-   "link": "https://www.aljazeera.com/news/2026/12/13/us-judge-blocks-trumps-plans-to-redevelop-east-potomac-golf-course?traffic_source=rss",
+   "title": "Russia-Ukraine war dominates discussions at G20 summit",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/russia-ukraine-war-dominates-discussions-at-g20-summit?traffic_source=rss",
    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-   "summary": "The order is the latest hurdle to the US president's efforts to reimagine the capital through construction projects.",
-   "published": "2026-12-13T20:30:08+00:00"
+   "summary": "Russia’s war on Ukraine dominated heated discussions at the G20 summit in Miami.",
+   "published": "2026-12-14T21:05:35+00:00"
   },
   {
-   "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
-   "link": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
+   "title": "At least 13 killed in armed attack in Colombia, president says",
+   "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
+   "published": "2026-12-14T18:16:02+00:00"
+  },
+  {
+   "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+   "link": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
    "source": "World news | The Guardian",
-   "summary": "Rescue operation continues as death toll rises to 13 and public is urged not to speculate about causes of explosion Death toll from factory blast rises to 13 – latest updates Serbia has begun three days of national mourn…",
-   "published": "2026-12-13T17:15:15+00:00"
+   "summary": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service Somali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially re…",
+   "published": "2026-12-14T09:57:54+00:00"
   }
  ],
  "sections": [
@@ -42,11 +42,32 @@
    "title": "Technology",
    "items": [
     {
-     "title": "Woolworths warns of pre-Christmas produce ‘gaps’ as fallout from cyber-attacks continues",
-     "link": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
-     "source": "World news | The Guardian",
-     "summary": "South-east Queensland, Adelaide and inner Melbourne are worst-hit areas for supply disruptions Get our breaking news email , free app or daily news podcast Shoppers have been faced with empty shelves at some Woolworths s…",
-     "published": "2026-12-13T06:43:25+00:00"
+     "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
+     "link": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
+     "source": "Ars Technica",
+     "summary": "Apple ignores citizenship, requires developers to remove apps to reinstate accounts.",
+     "published": "2026-12-14T21:18:21+00:00"
+    },
+    {
+     "title": "Finnish president warns of ‘AI catastrophe’ at G20",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/finnish-president-warns-of-ai-catastrophe-at-g20?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "summary": "Finnish President Alexander Stubb warns of an ‘AI catastrophe’ within the next six months as he speaks during the G20.",
+     "published": "2026-12-14T21:09:00+00:00"
+    },
+    {
+     "title": "UK must build more data centres to support AI, says ex-PM Blair",
+     "link": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
+     "published": "2026-12-14T15:57:56+00:00"
+    },
+    {
+     "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+     "link": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+     "source": "Ars Technica",
+     "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+     "published": "2026-12-14T12:00:59+00:00"
     }
    ]
   },
@@ -54,18 +75,25 @@
    "title": "Science and space",
    "items": [
     {
-     "title": "Plan for 1m datacenters in space would come at ‘significant cost’ to humans and environment",
-     "link": "https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say",
-     "source": "World news | The Guardian",
-     "summary": "FCC approved SpaceX Starmind network with no environmental review because space is not US territory Advocates say the decision by the Trump administration ’s Federal Communications Commission (FCC) to approve the permit …",
-     "published": "2026-12-13T15:54:09+00:00"
+     "title": "The Soviet space program was born there—now it's part of NASA's new Moon program",
+     "link": "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/",
+     "source": "Ars Technica",
+     "summary": "\"We look forward to working with NASA.\"",
+     "published": "2026-12-14T14:59:03+00:00"
     },
     {
-     "title": "For sale: Custom space program, ready to launch",
-     "link": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
-     "source": "Ars Technica",
-     "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
-     "published": "2026-12-12T12:11:14+00:00"
+     "title": "New environment minister appointed to tackle climate change",
+     "link": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "summary": "Sera Evans, MS for Afan Ogwr Rhondda, will lead the work in adapting to climate change.",
+     "published": "2026-12-14T19:30:30+00:00"
+    },
+    {
+     "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
+     "link": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "summary": "Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag.",
+     "published": "2026-12-14T01:09:17+00:00"
     },
     {
      "title": "Rare species of spider found in Wales for the first time",
@@ -80,32 +108,32 @@
    "title": "Business",
    "items": [
     {
-     "title": "India and Canada strike landmark trade deal after years of tensions",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "summary": "India and Canada have finalised a landmark deal, aiming to double bilateral trade by 2030.",
-     "published": "2026-12-13T16:55:58+00:00"
+     "title": "Trade wars, real wars and the economics of the G20",
+     "link": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "summary": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
+     "published": "2026-12-14T15:44:55+00:00"
     },
     {
-     "title": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade?",
-     "link": "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss",
+     "title": "US and India announce trade deal at G20 summit",
+     "link": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit?traffic_source=rss",
      "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "summary": "At least 13 died in blasts at a plant near Belgrade. Here is what we know, and why Serbia makes so many weapons.",
-     "published": "2026-12-13T19:38:50+00:00"
+     "summary": "A deal had been in the works for months and will have India buy goods worth $500bn in the next five years.",
+     "published": "2026-12-14T21:47:25+00:00"
     },
     {
-     "title": "Somalia relaunches national airline after 35-year absence from the skies",
-     "link": "https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "summary": "Somalia seeks to boost its economy and strengthen ties with its diaspora as its airline enters a competitive market.",
-     "published": "2026-12-13T16:58:28+00:00"
+     "title": "Did Russia really try to hack the UK’s energy network, and how do we know?",
+     "link": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
+     "source": "World news | The Guardian",
+     "summary": "Attributing a cyber-attack is highly complex, and one expert said deciding to do so was about ‘geopolitical posturing’ En route to the G20, Andy Burnham said it was almost certain that Russia’s FSB security agency had at…",
+     "published": "2026-12-14T15:35:35+00:00"
     },
     {
-     "title": "Israel FM Lapid says violent West Bank settlers are ‘terrorists’",
-     "link": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "summary": "The foreign minister also denied Israeli apartheid, genocide and the establishment of a Palestinian state.",
-     "published": "2026-12-13T16:39:22+00:00"
+     "title": "Should India's bank customers be worried about their money?",
+     "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+     "published": "2026-12-13T23:34:11+00:00"
     }
    ]
   },
@@ -113,32 +141,18 @@
    "title": "Health",
    "items": [
     {
-     "title": "Two dead and three in hospital after Sydney dance music festival Epik, where pill-testing was available",
-     "link": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
+     "title": "School meals in Sudan become scarce, sparking fears about children’s health",
+     "link": "https://www.aljazeera.com/features/2026/12/14/school-meals-in-sudan-become-scarce-sparking-fears-about-childrens-health?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "summary": "Sudan has witnessed growing poverty, with tens of thousands of children going hungry.",
+     "published": "2026-12-14T15:15:27+00:00"
+    },
+    {
+     "title": "Fifteen Australian sea lions to be given H5 bird flu vaccine in trial on Kangaroo Island",
+     "link": "https://www.theguardian.com/environment/2026/dec/15/fifteen-australian-sea-lions-to-be-given-h5-bird-flu-vaccine-in-trial-on-kangaroo-island",
      "source": "World news | The Guardian",
-     "summary": "Harm minimisation advocates call for year-round drug-checking services in NSW amid warnings of stifling heat and dangerous new drugs Get our breaking news email , free app or daily news podcast Two men have died and thre…",
-     "published": "2026-12-13T07:34:29+00:00"
-    },
-    {
-     "title": "Journey drummer Deen Castronovo dies aged 62",
-     "link": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "summary": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.",
-     "published": "2026-12-13T20:10:42+00:00"
-    },
-    {
-     "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosives factory – as it happened",
-     "link": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
-     "source": "World news | The Guardian",
-     "summary": "Three days of mourning declared after fatal blast at explosives factory near Belgrade injured more than 1,700 Some 240 people remain hospitalised, said Zlatibor Lončar, Serbia’s outgoing health minister. Amid streets and…",
-     "published": "2026-12-13T15:59:39+00:00"
-    },
-    {
-     "title": "'We called it our morning coffee': The deadly rise of cocaine in everyday life",
-     "link": "https://www.bbc.co.uk/news/articles/cqde1jzkkw5wo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "summary": "Cocaine deaths now outstrip those related to heroin, with drug charities warning people are underestimating the risks.",
-     "published": "2026-12-13T01:08:30+00:00"
+     "summary": "Pups and adults will receive the jab to protect the endangered population from ‘potentially catastrophic risk’ of H5N1 Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here A group of Au…",
+     "published": "2026-12-14T14:00:54+00:00"
     }
    ]
   }
