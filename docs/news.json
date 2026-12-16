@@ -1,12 +1,26 @@
 {
- "generated": "2026-12-16T00:55:48.466549+00:00",
+ "generated": "2026-12-16T15:48:32.360935+00:00",
  "important": [
   {
-   "title": "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
-   "link": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder",
+   "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+   "link": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+   "source": "NPR Topics: News",
+   "summary": "This is the first time a federal agent has faced criminal charges for the killing of Alex Pretti. And, after the G20 summit ended, one leader stayed behind: China's president.",
+   "published": "2026-12-16T07:21:39-05:00"
+  },
+  {
+   "title": "Indigenous protesters storm Indian state parliament",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/indigenous-protesters-storm-indian-state-parliament?traffic_source=rss",
+   "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+   "summary": "Indigenous protesters stormed the Chhattisgarh Legislative Assembly in India.",
+   "published": "2026-12-16T12:05:50+00:00"
+  },
+  {
+   "title": "US supreme court will hear Trump’s bid to toss $83m judgment won by writer E Jean Carroll in defamation case – live",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
    "source": "World news | The Guardian",
-   "summary": "Charges against Jesus Ochoa, a Customs and Border Protection agent, come nearly a year after Pretti was killed Minnesota prosecutors have charged a federal agent with second-degree murder in the death of Alex Pretti , a …",
-   "published": "2026-12-15T22:18:24+00:00"
+   "summary": "Justices agree to hear US president’s appeal to throw out an $83.3m verdict against him that writer E Jean Carroll won in a defamation lawsuit Sign up for the Breaking News US email Also from the US supreme court today, …",
+   "published": "2026-12-16T15:43:48+00:00"
   },
   {
    "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
@@ -21,26 +35,26 @@
    "source": "World news | The Guardian",
    "summary": "Interim leader Delcy Rodríguez says pardon includes ‘around 1,200 people’ as Marco Rubio hails releases Venezuela’s interim president has announced a presidential pardon for more than 1,000 political prisoners. Delcy Rod…",
    "published": "2026-12-15T13:52:00+00:00"
-  },
-  {
-   "title": "Could regional rivalries widen Sudan’s war?",
-   "link": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss",
-   "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-   "summary": "Military tensions along Sudan’s border with Ethiopia are testing Cairo’s red line.",
-   "published": "2026-12-16T00:11:02+00:00"
-  },
-  {
-   "title": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
-   "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-   "summary": "Iran's security chief Mohsen Rezaei says steps to break the US blockade are underway alongside efforts to neutralise it.",
-   "published": "2026-12-16T00:00:00+00:00"
   }
  ],
  "sections": [
   {
    "title": "Technology",
    "items": [
+    {
+     "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+     "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+     "published": "2026-12-16T14:46:00+00:00"
+    },
+    {
+     "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
+     "link": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+     "source": "World news | The Guardian",
+     "summary": "States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety, comparing AI to nuclear weapons A group of four US states ⁠sued leading American and Chinese AI ⁠companie…",
+     "published": "2026-12-16T15:25:57+00:00"
+    },
     {
      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
      "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
@@ -49,25 +63,11 @@
      "published": "2026-12-15T18:00:31+00:00"
     },
     {
-     "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – live",
-     "link": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-     "source": "World news | The Guardian",
-     "summary": "US president says AI talks with Chinese president will include ‘whether or not we want to do mutual guardrails, whether we want to do no guardrails’ Sign up to the Breaking News US email At the G20 last night, Donald Tru…",
-     "published": "2026-12-16T00:31:10+00:00"
-    },
-    {
-     "title": "Watch: Trying out South Korea's free official AI chatbot",
-     "link": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "summary": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go.",
-     "published": "2026-12-15T23:08:57+00:00"
-    },
-    {
-     "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-     "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
-     "published": "2026-12-15T18:02:43+00:00"
+     "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+     "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+     "source": "Ars Technica",
+     "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+     "published": "2026-12-16T12:15:53+00:00"
     }
    ]
   },
@@ -75,25 +75,18 @@
    "title": "Science and space",
    "items": [
     {
-     "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
+     "title": "Everyone's pivoting to military space—except this deep space startup",
+     "link": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
+     "source": "Ars Technica",
+     "summary": "Can one build a profitable space company whose primary purpose is space exploration?",
+     "published": "2026-12-16T14:43:16+00:00"
+    },
+    {
+     "title": "Europe votes to develop independent astronaut programme",
      "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
      "summary": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
      "published": "2026-12-15T16:49:01+00:00"
-    },
-    {
-     "title": "Europe takes €260m step towards becoming independent space power",
-     "link": "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa",
-     "source": "World news | The Guardian",
-     "summary": "Head of European Space Agency hails ministers’ ‘historic’ decision to kick off decade-long project that will cost €10bn European nations have agreed to start developing their first human space flight programme, a decisio…",
-     "published": "2026-12-15T18:24:28+00:00"
-    },
-    {
-     "title": "New environment minister appointed to tackle climate change challenge",
-     "link": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "summary": "Sera Evans, Member of the Senedd for Afan Ogwr Rhondda, will lead the work in adapting to climate change.",
-     "published": "2026-12-14T19:30:30+00:00"
     },
     {
      "title": "Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years",
@@ -108,32 +101,32 @@
    "title": "Business",
    "items": [
     {
-     "title": "Trade wars, real wars and the economics of the G20",
-     "link": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+     "title": "How EU-India trade deal will make chocolate and diamonds cheaper",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/how-eu-india-trade-deal-will-make-chocolate-and-diamonds-cheaper?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "summary": "How EU-India trade deal will make chocolate and diamonds cheaper",
+     "published": "2026-12-16T10:55:22+00:00"
+    },
+    {
+     "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+     "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "summary": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
-     "published": "2026-12-14T15:44:55+00:00"
+     "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+     "published": "2026-12-16T09:11:30+00:00"
     },
     {
-     "title": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?",
-     "link": "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss",
+     "title": "Is Christmas more expensive this year?",
+     "link": "https://www.bbc.co.uk/news/videos/ckregy49d7nzo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "summary": "Is Christmas more expensive this year? One stallholder at this Canterbury Christmas Market said her costs have \"gone up dramatically”. The UK inflation rate stays at 3.6% in the year to November, the Office for National …",
+     "published": "2026-12-16T11:50:47+00:00"
+    },
+    {
+     "title": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
+     "link": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
      "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "summary": "Kazakhstan, Uzbekistan and Turkiye have joined a US-backed corridor that bypasses Russia and Iran.",
-     "published": "2026-12-15T22:40:47+00:00"
-    },
-    {
-     "title": "Israeli forces kill Palestinian man during raid in the occupied West Bank",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/israeli-forces-kill-palestinian-man-during-raid-in-the-occupied-west-bank?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "summary": "Israeli forces killed Abdulkarim Saqqa by beating him during a raid of the Balata refugee camp in eastern Nablus.",
-     "published": "2026-12-15T19:33:46+00:00"
-    },
-    {
-     "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability",
-     "link": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
-     "source": "NPR Topics: News",
-     "summary": "Farmers are pressing Congress to pass a five year Farm Bill by the end of the week. But some think the bi-partisan agreement doesn't do enough to address the longer term economic viability of American farms.",
-     "published": "2026-12-15T17:06:56-05:00"
+     "summary": "Prime Minister Andy Burnham has promised a 'robust' response to the cyberattack, allegedly carried out by Russia.",
+     "published": "2026-12-16T09:48:44+00:00"
     }
    ]
   },
@@ -141,25 +134,25 @@
    "title": "Health",
    "items": [
     {
-     "title": "Food and Drug Administration approves first blood-draw cancer-screening test",
-     "link": "https://www.theguardian.com/us-news/2026/dec/15/blood-cancer-screening-fda",
+     "title": "Welsh health board criticised over ‘serious failings’ that contributed to two deaths",
+     "link": "https://www.theguardian.com/uk-news/2026/dec/16/welsh-health-board-criticised-over-serious-failings-contributed-to-two-deaths",
      "source": "World news | The Guardian",
-     "summary": "But experts caution that Galleri test missed 60% of cancers, gave false positives and should not replace other screenings The Food and Drug Administration (FDA) has approved the first screening test for cancer that uses …",
-     "published": "2026-12-15T23:03:14+00:00"
+     "summary": "Public services ombudsman report raises concerns over patient care at Betsi Cadwaladr University health board A Welsh health board, one of the most troubled in the UK, has been criticised for “serious failings” that cont…",
+     "published": "2026-12-16T15:10:02+00:00"
     },
     {
-     "title": "Privately prescribed cannabis may be riskier than illicit drug, UK advisers warn",
-     "link": "https://www.theguardian.com/society/2026/dec/15/privately-prescribed-cannabis-risk-illicit-drug-advisers-warn",
+     "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+     "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
      "source": "World news | The Guardian",
-     "summary": "Government review raises concerns over strength of products, prescribing practices and lack of evidence of effectiveness Millions of cannabis products being used by patients via private prescription in the UK may carry e…",
-     "published": "2026-12-15T19:24:45+00:00"
+     "summary": "At least 130 gas-fired power plants planned to meet AI datacenters’ rising energy needs, potentially releasing 864m tons of greenhouse gas emissions a year The galloping pace of new datacenter construction in the US will…",
+     "published": "2026-12-16T11:01:36+00:00"
     },
     {
-     "title": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
-     "link": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
-     "source": "World news | The Guardian",
-     "summary": "Locals welcome Independent Planning Commission decision to reject Bowdens silver project due to potential for ‘irreversible adverse health effects’ Get our breaking news email , free app or daily news podcast A controver…",
-     "published": "2026-12-15T22:06:06+00:00"
+     "title": "Cuba announces pardons for 709 prisoners ahead of Christmas",
+     "link": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "summary": "Cuba announces pardons for 709 prisoners, citing health, behaviour and offence types ahead of Christmas celebrations.",
+     "published": "2026-12-16T14:50:41+00:00"
     }
    ]
   }
