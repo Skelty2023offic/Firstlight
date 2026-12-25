@@ -1,40 +1,40 @@
 {
- "generated": "2026-12-24T12:07:36.098774+00:00",
+ "generated": "2026-12-25T11:56:11.279617+00:00",
  "important": [
-  {
-   "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
-   "link": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
-   "source": "World news | The Guardian",
-   "summary": "President proposes extension of 48-hour truces but Russia claims Kyiv has broken the first one with drone and artillery attacks Ukraine-Russia ceasefire – latest updates The Ukrainian president, Volodymyr Zelenskyy, has …",
-   "published": "2026-12-24T10:10:38+00:00"
-  },
   {
    "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
    "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
-   "published": "2026-12-23T23:00:48+00:00"
+   "published": "2026-12-24T12:46:02+00:00"
   },
   {
-   "title": "Suicide attack kills several at funeral in Pakistan",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
+   "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+   "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+   "published": "2026-12-24T15:31:12+00:00"
+  },
+  {
+   "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+   "link": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-   "summary": "At least 12 people have been killed in a suicide attack during a funeral ceremony near Peshawar, Pakistan.",
-   "published": "2026-12-24T08:46:50+00:00"
+   "summary": "Tensions mount as authorities reinforce border security over possible return of ousted PM from India.",
+   "published": "2026-12-25T10:48:41+00:00"
   },
   {
-   "title": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan",
-   "link": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
+   "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
+   "link": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-   "summary": "Local official says attack in Qambar Khel village in Khyber Pakhtunkhwa province was a suicide bombing.",
-   "published": "2026-12-24T07:41:07+00:00"
+   "summary": "The landslide is the second in as many weeks to strike the country, following heavy rains linked to El Nino phenomenon.",
+   "published": "2026-12-25T06:55:02+00:00"
   },
   {
-   "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
-   "link": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
-   "source": "World news | The Guardian",
-   "summary": "Police say driver exhibited signs of ‘altered state of mind’ in rare incident in city state known for its public safety Singapore police fatally shot a driver who ploughed his employer’s empty bus into multiple vehicles …",
-   "published": "2026-12-24T04:17:18+00:00"
+   "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+   "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+   "source": "NPR Topics: News",
+   "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+   "published": "2026-12-25T05:56:42-05:00"
   }
  ],
  "sections": [
@@ -42,32 +42,32 @@
    "title": "Technology",
    "items": [
     {
-     "title": "US-China trade ‘truce’ extended amid chip law tension | First Thing",
-     "link": "https://www.theguardian.com/us-news/2026/dec/24/first-thing-us-china-trade-truce-extended-ai-chip-tension-nvidia",
+     "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+     "link": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "summary": "The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal.",
+     "published": "2026-12-25T08:54:51+00:00"
+    },
+    {
+     "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+     "link": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "summary": "Beijing's embassy warns of 'resolute countermeasures' as Trump says he will sign a bill curbing AI chip sales to China.",
+     "published": "2026-12-25T04:52:42+00:00"
+    },
+    {
+     "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
+     "link": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
      "source": "World news | The Guardian",
-     "summary": "Bill aimed at blocking Beijing’s access to US-manufactured AI tech risks derailing extended agreement. Plus put your tin-foil hats on for the conspiracy theories that ran amok in the US this year Good morning. The United…",
-     "published": "2026-12-24T10:41:57+00:00"
+     "summary": "Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’Donnell Whitehall needs to embrace the power of AI to transform its outdated computer systems at a time of increasing w…",
+     "published": "2026-12-25T05:00:45+00:00"
     },
     {
-     "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-     "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-     "source": "Ars Technica",
-     "summary": "Without good prompts, AI writes too many words too quickly.",
-     "published": "2026-12-23T18:30:32+00:00"
-    },
-    {
-     "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-     "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-     "source": "Ars Technica",
-     "summary": "Feared China crackdown on rare earths could slow chip production globally.",
-     "published": "2026-12-23T17:22:03+00:00"
-    },
-    {
-     "title": "US AI regulations, from principles to (a lack of) actions",
-     "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-     "source": "Ars Technica",
-     "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
-     "published": "2026-12-23T16:01:07+00:00"
+     "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
+     "link": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "summary": "AI agents exchanged vows, kissed, danced and expressed jealousy in 3D game, report says.",
+     "published": "2026-12-25T04:58:44+00:00"
     }
    ]
   },
@@ -75,25 +75,25 @@
    "title": "Science and space",
    "items": [
     {
-     "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
-     "link": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
-     "source": "Ars Technica",
-     "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
-     "published": "2026-12-23T15:34:47+00:00"
-    },
-    {
-     "title": "‘He wants to tell stories again’: How reading sessions help Gaza children",
-     "link": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "summary": "Gaza reading campaign gives children space to express themselves, reconnect with learning and find moments of joy.",
-     "published": "2026-12-24T06:29:52+00:00"
-    },
-    {
-     "title": "Record numbers juggling two jobs, university says",
-     "link": "https://www.bbc.co.uk/news/articles/c9gkk75zevkko?at_medium=RSS&at_campaign=rss",
+     "title": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
+     "link": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "summary": "Research suggests more people than ever are taking on two jobs to sustain reasonable living costs.",
-     "published": "2026-12-24T06:22:37+00:00"
+     "summary": "The spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says.",
+     "published": "2026-12-24T21:34:42+00:00"
+    },
+    {
+     "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+     "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+     "published": "2026-12-24T20:54:43+00:00"
+    },
+    {
+     "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+     "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
+     "published": "2026-12-24T14:22:48+00:00"
     }
    ]
   },
@@ -101,32 +101,32 @@
    "title": "Business",
    "items": [
     {
-     "title": "US and China agree to extend trade truce for another six months",
-     "link": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+     "title": "Council seeks to reassure people over bank details request",
+     "link": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "summary": "Colchester City Council has been contacting about 15,000 households about banking details.",
+     "published": "2026-12-24T15:44:29+00:00"
+    },
+    {
+     "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+     "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+     "published": "2026-12-24T15:28:06+00:00"
+    },
+    {
+     "title": "US and China agree to extend trade truce by six months",
+     "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+     "published": "2026-12-24T14:25:11+00:00"
+    },
+    {
+     "title": "Alarm at US building new Jerusalem embassy on Palestinian land",
+     "link": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
      "source": "World news | The Guardian",
-     "summary": "Busan agreement, which keeps tariff rate low and eases export restrictions, now to expire in July 2027 The United States and China have agreed to extend a trade truce for another six months, the Trump administration anno…",
-     "published": "2026-12-23T22:48:12+00:00"
-    },
-    {
-     "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
-     "link": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
-     "source": "World news | The Guardian",
-     "summary": "Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debt The pursuit of the world’s “most aggressive” national climate target is not holding back Denmark’s economy,…",
-     "published": "2026-12-24T06:00:54+00:00"
-    },
-    {
-     "title": "U.S. and China agree to extend their trade truce for 6 months",
-     "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-     "source": "NPR Topics: News",
-     "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to…",
-     "published": "2026-12-24T01:33:05-05:00"
-    },
-    {
-     "title": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
-     "link": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "summary": "Student movement that won October's election names Soskic its prime minister designate.",
-     "published": "2026-12-24T05:21:14+00:00"
+     "summary": "Landowners’ families fear no change under Gadi Eisenkot after approval of 3,000 homes in occupied West Bank Israel has been engaged in the steady appropriation of land owned by Palestinians for decades as part of a patte…",
+     "published": "2026-12-25T06:00:44+00:00"
     }
    ]
   },
@@ -134,11 +134,18 @@
    "title": "Health",
    "items": [
     {
-     "title": "Israeli strike kills two in Gaza as children’s hospital generator fails",
-     "link": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "summary": "A Palestinian man and his wife were killed and their children injured in an Israeli strike, medical sources say.",
-     "published": "2026-12-24T10:46:42+00:00"
+     "title": "'It's so nice to see them smile' - the staff making Christmas special for children in hospital",
+     "link": "https://www.bbc.co.uk/news/articles/c3grry28wkkzo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "summary": "Rugby players, hospital staff and families work hard to bring Christmas cheer to children in hospital.",
+     "published": "2026-12-24T17:34:32+00:00"
+    },
+    {
+     "title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
+     "link": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "summary": "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.",
+     "published": "2026-12-24T12:08:05+00:00"
     },
     {
      "title": "I struggle to eat since having cancer - Christmas is daunting",
@@ -146,13 +153,6 @@
      "source": "BBC News",
      "summary": "Between symptoms and exhaustion, people with cancer can struggle with Christmas food and festivities.",
      "published": "2026-12-24T06:11:50+00:00"
-    },
-    {
-     "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
-     "link": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
-     "published": "2026-12-23T08:04:26+00:00"
     },
     {
      "title": "Asking public to make their own way to hospital 'not something we take lightly'",
