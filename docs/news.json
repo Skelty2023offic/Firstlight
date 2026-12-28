@@ -1,40 +1,40 @@
 {
- "generated": "2026-12-27T11:36:20.780384+00:00",
+ "generated": "2026-12-28T13:55:05.729109+00:00",
  "important": [
   {
-   "title": "Hezbollah's top military commander killed in Israeli air strike",
-   "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "title": "Serbia's student-led movement declares victory in presidential election",
+   "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-   "published": "2026-12-27T06:48:17+00:00"
+   "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+   "published": "2026-12-28T03:10:33+00:00"
   },
   {
-   "title": "Boko Haram attack kills dozens of Chadian soldiers",
-   "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+   "title": "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6085695/poll-americans-support-for-u-s-involvement-in-china-taiwan-conflict-has-dropped",
    "source": "NPR Topics: News",
-   "summary": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
-   "published": "2026-12-26T06:32:03-05:00"
+   "summary": "Amid the wars, data shows Americans' support for direct intervention in a potential Chinese invasion of Taiwan dropped this year. Though overall support stays high, experts cite conflict fatigue.",
+   "published": "2026-12-28T04:49:18-05:00"
   },
   {
-   "title": "At least 14 die in retirement home fire in Brazil",
-   "link": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
-   "source": "World news | The Guardian",
-   "summary": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government offi…",
-   "published": "2026-12-26T05:27:33+00:00"
+   "title": "Why has the US struck Cuba and what do we know so far?",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+   "published": "2026-12-28T13:10:17+00:00"
   },
   {
-   "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
-   "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
-   "source": "NPR Topics: News",
-   "summary": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party…",
-   "published": "2026-12-27T02:31:29-05:00"
-  },
-  {
-   "title": "Israeli strike kills Hezbollah’s chief of staff near Beirut",
-   "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+   "title": "US strikes Cuba: What we know so far",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/us-strikes-cuba-what-we-know-so-far?traffic_source=rss",
    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-   "summary": "Hezbollah says a public funeral would be held in southern Lebanon after Mohammad Ali Sharaf, or Hajj Abu Issa killed.",
-   "published": "2026-12-27T03:11:59+00:00"
+   "summary": "US strikes Cuba: What we know so far",
+   "published": "2026-12-28T12:30:11+00:00"
+  },
+  {
+   "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+   "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+   "published": "2026-12-28T10:58:53+00:00"
   }
  ],
  "sections": [
@@ -42,32 +42,32 @@
    "title": "Technology",
    "items": [
     {
-     "title": "If AI is so good, why is no one using it? | Eduardo Porter",
-     "link": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-     "source": "World news | The Guardian",
-     "summary": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence’s capabilities are mind-boggling and improving at breakne…",
-     "published": "2026-12-26T13:00:23+00:00"
+     "title": "China warns of countermeasures over proposed US AI chip restrictions",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/china-warns-of-countermeasures-over-proposed-us-ai-chip-restrictions?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "summary": "China has warned of ‘resolute countermeasures’ if the US implements proposed restrictions on AI chip exports.",
+     "published": "2026-12-28T13:11:35+00:00"
     },
     {
-     "title": "German voice actors who fear being dubbed out of existence by AI",
-     "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+     "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
-     "published": "2026-12-26T00:15:05+00:00"
+     "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+     "published": "2026-12-28T08:29:23+00:00"
     },
     {
-     "title": "Bunnings warns all online customers they may have been affected in cyber-attack",
-     "link": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+     "title": "2026 was the year that AI changed security forever",
+     "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+     "source": "Ars Technica",
+     "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+     "published": "2026-12-28T13:00:38+00:00"
+    },
+    {
+     "title": "Bakers bemoan impossible cake designs inspired by AI",
+     "link": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
      "source": "World news | The Guardian",
-     "summary": "Hardware giant’s emails come as Electrolux reveals 18,000 online customers’ credit card details could have been stolen Get our breaking news email , free app or daily news podcast Bunnings has warned all its online shopp…",
-     "published": "2026-12-27T04:26:39+00:00"
-    },
-    {
-     "title": "The president is now in charge of picking the head of the Copyright Office",
-     "link": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
-     "source": "NPR Topics: News",
-     "summary": "Some copyright insiders worry that the change might politicize the usually even-handed office, during a time when there are a number of legal questions and cases involving copyright and AI.",
-     "published": "2026-12-27T05:00:00-05:00"
+     "summary": "With more customers using AI for inspiration, cake-makers are finding it increasingly hard to meet clients’ expectations From glassy glazing to gravity-defying tiers, maximalist cakes have long thrived in the Instagram e…",
+     "published": "2026-12-28T12:00:19+00:00"
     }
    ]
   },
@@ -82,18 +82,51 @@
      "published": "2026-12-27T07:08:19+00:00"
     },
     {
-     "title": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
-     "link": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength",
-     "source": "NPR Topics: News",
-     "summary": "Over the course of a week, we'll send you the essentials of gaining muscle and strength, based on the latest research and interviews with some of the leading experts in the world. Sign up here.",
-     "published": "2026-12-27T05:01:00-05:00"
+     "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
+     "link": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
+     "source": "World news | The Guardian",
+     "summary": "People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastrophe After the world’s hottest summer since records began in 1850, the death toll from extreme…",
+     "published": "2026-12-28T09:56:40+00:00"
     },
     {
-     "title": "Three people die in ICE custody in December, marking grim record",
-     "link": "https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days",
+     "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+     "link": "https://www.bbc.co.uk/news/videos/cmx22pryr93yo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+     "published": "2026-12-27T21:44:10+00:00"
+    },
+    {
+     "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+     "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+     "published": "2026-12-27T19:07:14+00:00"
+    }
+   ]
+  },
+  {
+   "title": "Business",
+   "items": [
+    {
+     "title": "Steel industry calls on UK government for £2.5bn promised investment",
+     "link": "https://www.theguardian.com/business/2026/dec/28/steel-industry-government-promised-investment",
      "source": "World news | The Guardian",
-     "summary": "Total of 33 deaths from 1 January to 26 December makes 2026 deadliest year on record in US immigration detention Three people died in US immigration custody in the space of four days in December, making 2026 the deadlies…",
-     "published": "2026-12-26T22:44:23+00:00"
+     "summary": "Money was set aside when Labour came to power to help sector decarbonise and compete on global market The British steel industry has called for the government to move ahead with £2.5bn in promised investment that has rem…",
+     "published": "2026-12-28T12:57:48+00:00"
+    },
+    {
+     "title": "US strikes Cuba: The Caribbean island explained in maps and charts",
+     "link": "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "summary": "After US strikes on Havana, we break down the island's people, economy, leadership and long feud with Washington.",
+     "published": "2026-12-28T09:50:18+00:00"
+    },
+    {
+     "title": "Crime keeps falling. Researchers are studying ways to keep it that way",
+     "link": "https://www.npr.org/2026/12/28/nx-s1-6089181/crime-murder-continues-steady-declines",
+     "source": "NPR Topics: News",
+     "summary": "It's the fourth straight year of declining crime rates, following an uptick during the pandemic. Crime analysts are working to understand how to harness that energy for the long term.",
+     "published": "2026-12-28T05:00:00-05:00"
     }
    ]
   },
@@ -101,11 +134,11 @@
    "title": "Health",
    "items": [
     {
-     "title": "Cuba approves homegrown Alzheimer’s drug",
-     "link": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "summary": "NeuralCIM is approved as health system struggles under US fuel blockade.",
-     "published": "2026-12-27T10:14:17+00:00"
+     "title": "Could GLP-1s be a longevity drug — or is the hype ahead of the science?",
+     "link": "https://www.npr.org/2026/12/28/nx-s1-6072199/glp1-longevity-drug-aging-disease",
+     "source": "NPR Topics: News",
+     "summary": "GLP-1s have been shown to combat obesity, diabetes, sleep apnea and heart disease. Some experts think they may also be the next anti-aging drug, even in people without these chronic conditions.",
+     "published": "2026-12-28T05:00:00-05:00"
     },
     {
      "title": "Why 2027 could be a bumpy year for NI's health service",
@@ -115,18 +148,18 @@
      "published": "2026-12-27T09:28:35+00:00"
     },
     {
-     "title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
-     "link": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
-     "source": "NPR Topics: News",
-     "summary": "It was a tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. But there was good news, too. We hope our quiz offers a measure of optimism.",
-     "published": "2026-12-27T05:00:00-05:00"
+     "title": "Israeli attacks on Gaza kill one person as hospital generators fail",
+     "link": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "summary": "Lack of fuel shuts off generators at two of enclave's main hospitals, putting patients at risk.",
+     "published": "2026-12-28T11:53:44+00:00"
     },
     {
-     "title": "Pig farrowing crates to be phased out in EU after outcry over animals in cages",
-     "link": "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages",
-     "source": "World news | The Guardian",
-     "summary": "Draft legislation for ‘a transition to pen systems’ will be tabled next year along with proposals to ban hen cages and killing of male chicks The practice of keeping mother pigs in crates that severely harm their health …",
-     "published": "2026-12-27T07:00:46+00:00"
+     "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+     "link": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "summary": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
+     "published": "2026-12-28T09:09:15+00:00"
     }
    ]
   }
