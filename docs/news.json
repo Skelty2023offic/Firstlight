@@ -1,53 +1,46 @@
 {
- "generated": "2026-12-28T13:55:05.729109+00:00",
+ "generated": "2026-12-29T13:18:33.242054+00:00",
  "important": [
   {
-   "title": "Serbia's student-led movement declares victory in presidential election",
-   "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-   "published": "2026-12-28T03:10:33+00:00"
-  },
-  {
-   "title": "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack",
-   "link": "https://www.npr.org/2026/12/28/nx-s1-6085695/poll-americans-support-for-u-s-involvement-in-china-taiwan-conflict-has-dropped",
-   "source": "NPR Topics: News",
-   "summary": "Amid the wars, data shows Americans' support for direct intervention in a potential Chinese invasion of Taiwan dropped this year. Though overall support stays high, experts cite conflict fatigue.",
-   "published": "2026-12-28T04:49:18-05:00"
-  },
-  {
-   "title": "Why has the US struck Cuba and what do we know so far?",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-   "published": "2026-12-28T13:10:17+00:00"
-  },
-  {
-   "title": "US strikes Cuba: What we know so far",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/us-strikes-cuba-what-we-know-so-far?traffic_source=rss",
+   "title": "The Cuba attack: A desperate attempt to distract",
+   "link": "https://www.aljazeera.com/opinions/2026/12/29/the-cuba-attack-a-desperate-attempt-to-distract?traffic_source=rss",
    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-   "summary": "US strikes Cuba: What we know so far",
-   "published": "2026-12-28T12:30:11+00:00"
+   "summary": "Striking an embargoed island cannot make dismal approval ratings, the Iran debacle and the Epstein files go away.",
+   "published": "2026-12-29T10:53:42+00:00"
   },
   {
-   "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-   "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+   "title": "Why has the US launched an attack on Cuba?",
+   "link": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-   "published": "2026-12-28T10:58:53+00:00"
+   "summary": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
+   "published": "2026-12-28T14:19:07+00:00"
+  },
+  {
+   "title": "At least three killed as powerful storm batters US east coast",
+   "link": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
+   "source": "World news | The Guardian",
+   "summary": "Three people died when trees fell amid the storm, which also disrupted travel and knocked out power to hundreds of thousands of homes and businesses At least three people were killed on Monday in a powerful storm that hi…",
+   "published": "2026-12-29T03:38:53+00:00"
+  },
+  {
+   "title": "Experts and officials question what’s next after Trump’s strikes on Cuba",
+   "link": "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba",
+   "source": "World news | The Guardian",
+   "summary": "Trump declared US airstrikes on Havana a success but it’s unclear what Washington plans to do and what the goal is Donald Trump has declared the US airstrikes on Cuba a success. But the administration’s comments after th…",
+   "published": "2026-12-29T13:00:54+00:00"
+  },
+  {
+   "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
+   "link": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss",
+   "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+   "summary": "Questions being raised on whether her aborted homecoming was calculated gamble, and if it has deepened Delhi-Dhaka rift.",
+   "published": "2026-12-29T12:07:57+00:00"
   }
  ],
  "sections": [
   {
    "title": "Technology",
    "items": [
-    {
-     "title": "China warns of countermeasures over proposed US AI chip restrictions",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/china-warns-of-countermeasures-over-proposed-us-ai-chip-restrictions?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "summary": "China has warned of ‘resolute countermeasures’ if the US implements proposed restrictions on AI chip exports.",
-     "published": "2026-12-28T13:11:35+00:00"
-    },
     {
      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
@@ -63,11 +56,18 @@
      "published": "2026-12-28T13:00:38+00:00"
     },
     {
-     "title": "Bakers bemoan impossible cake designs inspired by AI",
-     "link": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
+     "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+     "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+     "published": "2026-12-28T03:37:58+00:00"
+    },
+    {
+     "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
+     "link": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
      "source": "World news | The Guardian",
-     "summary": "With more customers using AI for inspiration, cake-makers are finding it increasingly hard to meet clients’ expectations From glassy glazing to gravity-defying tiers, maximalist cakes have long thrived in the Instagram e…",
-     "published": "2026-12-28T12:00:19+00:00"
+     "summary": "Experts say barrage of AI videos on social media falsely portray Cubans celebrating attack or exaggerate US strikes Misinformation quickly circulated online in the hours after the US launched a military strike on Cuba on…",
+     "published": "2026-12-29T13:00:54+00:00"
     }
    ]
   },
@@ -75,11 +75,11 @@
    "title": "Science and space",
    "items": [
     {
-     "title": "Rise in rare bird sightings part of climate change",
-     "link": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "summary": "Egrets, waxwings and spoonbills have been seen in the North East this year.",
-     "published": "2026-12-27T07:08:19+00:00"
+     "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
+     "link": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "summary": "Heatwaves, fires and floods hit six continents, with El Nino only part of the story, according to a new climate report.",
+     "published": "2026-12-29T06:25:22+00:00"
     },
     {
      "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
@@ -87,20 +87,6 @@
      "source": "World news | The Guardian",
      "summary": "People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastrophe After the world’s hottest summer since records began in 1850, the death toll from extreme…",
      "published": "2026-12-28T09:56:40+00:00"
-    },
-    {
-     "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-     "link": "https://www.bbc.co.uk/news/videos/cmx22pryr93yo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
-     "published": "2026-12-27T21:44:10+00:00"
-    },
-    {
-     "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-     "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
-     "published": "2026-12-27T19:07:14+00:00"
     }
    ]
   },
@@ -108,25 +94,25 @@
    "title": "Business",
    "items": [
     {
-     "title": "Steel industry calls on UK government for £2.5bn promised investment",
-     "link": "https://www.theguardian.com/business/2026/dec/28/steel-industry-government-promised-investment",
+     "title": "Ukraine on track to connect most renewable energy in almost five years",
+     "link": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
      "source": "World news | The Guardian",
-     "summary": "Money was set aside when Labour came to power to help sector decarbonise and compete on global market The British steel industry has called for the government to move ahead with £2.5bn in promised investment that has rem…",
-     "published": "2026-12-28T12:57:48+00:00"
+     "summary": "Country expected to add enough new wind and solar projects to power the equivalent of nearly 2m homes Ukraine is on track to connect more renewable energy capacity in 2026 than in any year since Russia’s full-scale invas…",
+     "published": "2026-12-29T06:00:42+00:00"
     },
     {
-     "title": "US strikes Cuba: The Caribbean island explained in maps and charts",
-     "link": "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts?traffic_source=rss",
+     "title": "UK must break reliance on fossil fuels, energy minister says ahead of Rosebank decision",
+     "link": "https://www.theguardian.com/uk-news/2026/dec/29/uk-must-break-rosebank-oilfield-reliance-on-fossil-fuels-says-energy-minister",
+     "source": "World news | The Guardian",
+     "summary": "Michael Shanks says government is ‘facing a line in the sand’ as decision on Rosebank oilfield approaches The government is determined to break Britain’s reliance on volatile fossil fuel markets “once and for all”, an en…",
+     "published": "2026-12-29T10:45:23+00:00"
+    },
+    {
+     "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
+     "link": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss",
      "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "summary": "After US strikes on Havana, we break down the island's people, economy, leadership and long feud with Washington.",
-     "published": "2026-12-28T09:50:18+00:00"
-    },
-    {
-     "title": "Crime keeps falling. Researchers are studying ways to keep it that way",
-     "link": "https://www.npr.org/2026/12/28/nx-s1-6089181/crime-murder-continues-steady-declines",
-     "source": "NPR Topics: News",
-     "summary": "It's the fourth straight year of declining crime rates, following an uptick during the pandemic. Crime analysts are working to understand how to harness that energy for the long term.",
-     "published": "2026-12-28T05:00:00-05:00"
+     "summary": "On the ground in the West Bank and Gaza, reality is already diverging from the new Israeli government’s rhetoric.",
+     "published": "2026-12-29T07:39:20+00:00"
     }
    ]
   },
@@ -134,25 +120,25 @@
    "title": "Health",
    "items": [
     {
-     "title": "Could GLP-1s be a longevity drug — or is the hype ahead of the science?",
-     "link": "https://www.npr.org/2026/12/28/nx-s1-6072199/glp1-longevity-drug-aging-disease",
-     "source": "NPR Topics: News",
-     "summary": "GLP-1s have been shown to combat obesity, diabetes, sleep apnea and heart disease. Some experts think they may also be the next anti-aging drug, even in people without these chronic conditions.",
-     "published": "2026-12-28T05:00:00-05:00"
+     "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+     "link": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+     "source": "Ars Technica",
+     "summary": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
+     "published": "2026-12-29T13:00:18+00:00"
     },
     {
-     "title": "Why 2027 could be a bumpy year for NI's health service",
-     "link": "https://www.bbc.co.uk/news/articles/ckj05llp957ro?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "summary": "As Northern Ireland prepares to head to the polls next year, what are the big challenges facing the health service?",
-     "published": "2026-12-27T09:28:35+00:00"
+     "title": "‘Extremely dangerous’ drug cocktail known as Happy Water seized for first time in Australia",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/29/extremely-dangerous-drug-cocktail-happy-water-seized-for-first-time-australia-ntwnfb",
+     "source": "World news | The Guardian",
+     "summary": "Happy Water has led to hospitalisations and deaths overseas, while batch found by federal police had high dose of MDMA Get our breaking news email , free app or daily news podcast A highly dangerous synthetic drug cockta…",
+     "published": "2026-12-29T04:57:00+00:00"
     },
     {
-     "title": "Israeli attacks on Gaza kill one person as hospital generators fail",
-     "link": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss",
-     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-     "summary": "Lack of fuel shuts off generators at two of enclave's main hospitals, putting patients at risk.",
-     "published": "2026-12-28T11:53:44+00:00"
+     "title": "Whodunnit? Who cares: study finds crime fiction fans read for the people, not the puzzle",
+     "link": "https://www.theguardian.com/books/2026/dec/29/crime-fiction-fans-read-for-the-people-not-the-puzzle",
+     "source": "World news | The Guardian",
+     "summary": "In-depth interviews suggest genre’s popularity stems from its ability to shine light on life’s complexities Do people read Poirot for the puzzle of whodunnit? Are they drawn to action thrillers by bone-crunching violence…",
+     "published": "2026-12-29T12:04:52+00:00"
     },
     {
      "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
