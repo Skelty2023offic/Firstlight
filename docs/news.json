@@ -1,40 +1,40 @@
 {
- "generated": "2027-01-01T13:25:11.344820+00:00",
+ "generated": "2027-01-02T11:57:15.246210+00:00",
  "important": [
   {
-   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-   "published": "2027-01-01T04:10:27+00:00"
-  },
-  {
-   "title": "Manhunt under way in WA after woman dies and another hospitalised following alleged attack",
-   "link": "https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb",
+   "title": "Man in custody after woman dies and another hospitalised following alleged attack in WA",
+   "link": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
    "source": "World news | The Guardian",
-   "summary": "Western Australian police are searching for Tristan Lemuel Archer, 37, in the Wagin and Dumbleyung area south of Perth Get our breaking news email , free app or daily news podcast A major manhunt is under way after an al…",
-   "published": "2027-01-01T10:56:01+00:00"
+   "summary": "Public helps track down Tristan Lemuel Archer, 37, after Friday morning incident Get our breaking news email , free app or daily news podcast A major manhunt is over after the public helped track down a man being sought …",
+   "published": "2027-01-01T21:59:00+00:00"
   },
   {
-   "title": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
-   "link": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss",
-   "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-   "summary": "The Communist Control Act has rarely been used. Critics fear Trump might use it to target opponents on the left.",
-   "published": "2027-01-01T10:31:00+00:00"
-  },
-  {
-   "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-   "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "title": "How fresh attacks on Iran by US and Israel have unfolded",
+   "link": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-   "published": "2027-01-01T11:03:29+00:00"
+   "summary": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.",
+   "published": "2027-01-02T11:15:04+00:00"
   },
   {
-   "title": "Israeli attacks in Gaza kill 15, including two children",
-   "link": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+   "title": "What we know about US and Israel's latest strikes on Iran",
+   "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+   "published": "2027-01-02T11:13:58+00:00"
+  },
+  {
+   "title": "Iran pledges military response after new US-Israel attacks on key officials",
+   "link": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss",
    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-   "summary": "The dead include seven members of the same family, all of whom were cousins of a Gaza-based Al Jazeera correspondent.",
-   "published": "2027-01-01T08:36:29+00:00"
+   "summary": "Senior officials, facilities and civilian infrastructure are being attacked again as the internet is cut off in Iran.",
+   "published": "2027-01-02T09:03:12+00:00"
+  },
+  {
+   "title": "The U.S. and Israel have launched new strikes against Iran",
+   "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+   "source": "NPR Topics: News",
+   "summary": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+   "published": "2027-01-01T18:48:46-05:00"
   }
  ],
  "sections": [
@@ -49,25 +49,11 @@
      "published": "2027-01-01T12:00:59+00:00"
     },
     {
-     "title": "US school group that educates children using AI prepares to open London branch",
-     "link": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
-     "source": "World news | The Guardian",
-     "summary": "Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff ‘guides’ A US private school group that replaces teachers with motivational “guides” and boasts of educating children at do…",
-     "published": "2027-01-01T12:00:19+00:00"
-    },
-    {
      "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
      "link": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
      "source": "World news | The Guardian",
      "summary": "Hackers accessed 4,300 Australian and New Zealand customers’ details, as sleepwear brand Peter Alexander also notifies customers of website breach Get our breaking news email , free app or daily news podcast Chemist Ware…",
      "published": "2027-01-01T06:58:16+00:00"
-    },
-    {
-     "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-     "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-     "published": "2026-12-31T01:52:39+00:00"
     }
    ]
   },
@@ -75,11 +61,18 @@
    "title": "Science and space",
    "items": [
     {
-     "title": "Astronaut wants to inspire more girls into space",
-     "link": "https://www.bbc.co.uk/news/articles/cmgllx2g7x9lo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "summary": "Dr Rosemary Coogan, who was raised in Brighton, is set for a space mission by 2030.",
-     "published": "2026-12-31T06:14:43+00:00"
+     "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+     "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+     "source": "Ars Technica",
+     "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+     "published": "2027-01-01T19:01:50+00:00"
+    },
+    {
+     "title": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
+     "link": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says",
+     "source": "World news | The Guardian",
+     "summary": "UN framework aims to generate billions of dollars a year for poor and vulnerable communities hit by the climate crisis A global tax treaty that could force fossil fuel companies to pay for their damage to the climate is …",
+     "published": "2027-01-02T08:00:45+00:00"
     },
     {
      "title": "Why your hangover might feel especially bad - and food swaps to try today",
@@ -87,13 +80,6 @@
      "source": "BBC News",
      "summary": "Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat after a heavy night.",
      "published": "2027-01-01T01:43:13+00:00"
-    },
-    {
-     "title": "Wildcats breed in England for first time in a century",
-     "link": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "summary": "The critically endangered species has been spotted after being released in Somerset in 2025.",
-     "published": "2026-12-31T16:30:59+00:00"
     }
    ]
   },
@@ -115,18 +101,18 @@
      "published": "2027-01-01T06:18:08+00:00"
     },
     {
-     "title": "Household energy bills forecast to fall in spring - but by just 1%",
-     "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-     "published": "2026-12-31T09:21:59+00:00"
-    },
-    {
      "title": "Energy bills rise for millions as price cap jumps by 26%",
      "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
      "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
      "published": "2027-01-01T10:43:50+00:00"
+    },
+    {
+     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+     "published": "2027-01-01T04:10:27+00:00"
     }
    ]
   },
@@ -134,25 +120,25 @@
    "title": "Health",
    "items": [
     {
-     "title": "'Dehumanising' - Blood cancer patients isolate for weeks with just a commode",
-     "link": "https://www.bbc.co.uk/news/articles/c9rkggg13vp7o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "summary": "The hospital risks losing accreditation for specialist blood cancer treatment if improvements are not made.",
-     "published": "2026-12-31T06:08:22+00:00"
+     "title": "Colombia’s president says strike on drug trafficking group kills 31",
+     "link": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
+     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+     "summary": "President Abelardo De la Espriella says a drug trafficking group in the northern La Guajira department was targeted.",
+     "published": "2027-01-02T09:48:13+00:00"
     },
     {
-     "title": "Former Liberia vice-president ordered back to prison over drug charges",
-     "link": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "summary": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
-     "published": "2026-12-31T06:48:52+00:00"
+     "title": "At least 97 people killed and hundreds wounded in joint US-Israel strikes on Iran, health ministry says – live",
+     "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+     "source": "World news | The Guardian",
+     "summary": "Iran claims Mojtaba Khamenei not dead, though no independent confirmation is available Full report: US and Israel launch airstrikes against Iran Analysis: Trump lashes out with madness and fire What we know so far about …",
+     "published": "2027-01-02T11:38:04+00:00"
     },
     {
-     "title": "New year flu surge possible after Christmas meet-ups, despite fall in cases",
-     "link": "https://www.bbc.co.uk/news/articles/cqx220kzwj7ro?at_medium=RSS&at_campaign=rss",
+     "title": "My best friend tried to be my surrogate three times after cancer left me infertile",
+     "link": "https://www.bbc.co.uk/news/articles/cqe9kepynk38o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "summary": "Fewer people were in hospital with flu last week in England but cases could pick up again after the festive celebrations, say experts.",
-     "published": "2026-12-31T10:50:55+00:00"
+     "summary": "Jordan went through three rounds of IVF to try and make her best friend's dream of having a child come true.",
+     "published": "2027-01-02T07:42:58+00:00"
     }
    ]
   }
